@@ -35,10 +35,10 @@
 
 <!-- CONTRIBUTIONS:START -->
 <p align="center">
-<img src="https://img.shields.io/badge/Contributions-456-0369a1?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Commits-235-0284c7?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Pull%20requests-37-0891b2?style=for-the-badge" />
-<img src="https://img.shields.io/badge/Issues-41-0ea5e9?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Contributions-463-0369a1?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Commits-236-0284c7?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Pull%20requests-38-0891b2?style=for-the-badge" />
+<img src="https://img.shields.io/badge/Issues-46-0ea5e9?style=for-the-badge" />
 </p>
 <!-- CONTRIBUTIONS:END -->
 
